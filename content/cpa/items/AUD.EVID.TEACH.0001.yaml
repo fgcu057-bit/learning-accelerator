@@ -1,0 +1,8 @@
+id: AUD.EVID.TEACH.0001
+type: teach_back
+section: AUD
+topic: AUD.EVID
+prompt: "Teach back why external confirmations are generally more reliable than internal evidence."
+difficulty: 1
+tags:
+  - teachback

@@ -1,0 +1,12 @@
+id: TCP.INDIV.0001
+type: recall
+section: TCP
+topic: TCP.INDIV
+format: short_answer
+prompt: "Name one planning lever to reduce current-year taxable income for an individual."
+choices: []
+answer_key: "Accelerate deductions (e.g., charitable giving), defer income, maximize retirement contributions, or harvest capital losses."
+explanation: "Tax planning often shifts timing of income/deductions or uses deferral vehicles."
+difficulty: 1
+sources:
+  - "Planning basics"

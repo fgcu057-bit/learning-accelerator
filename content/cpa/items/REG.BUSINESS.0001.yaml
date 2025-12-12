@@ -1,0 +1,12 @@
+id: REG.BUSINESS.0001
+type: recall
+section: REG
+topic: REG.BUSINESS
+format: short_answer
+prompt: "How is a partnership's ordinary business income reported to partners?"
+choices: []
+answer_key: "Reported on Schedule K-1 and flows through to each partner's return."
+explanation: "Partnership income is not taxed at the entity level; items flow through via Schedule K-1."
+difficulty: 1
+sources:
+  - "IRC Subchapter K"

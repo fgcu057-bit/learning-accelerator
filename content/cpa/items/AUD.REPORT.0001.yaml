@@ -1,0 +1,12 @@
+id: AUD.REPORT.0001
+type: recall
+section: AUD
+topic: AUD.REPORT
+format: short_answer
+prompt: "What paragraph is added for an emphasis-of-matter in a standard audit report?"
+choices: []
+answer_key: "An emphasis-of-matter paragraph after the opinion paragraph, referencing the matter."
+explanation: "Emphasis-of-matter paragraphs follow the opinion and draw attention to appropriately presented matters."
+difficulty: 1
+sources:
+  - "AU-C 706"

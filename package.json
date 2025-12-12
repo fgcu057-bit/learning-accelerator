@@ -1,0 +1,26 @@
+{
+  "name": "learning-accelerator",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "validate:content": "ts-node apps/cli/src/validate-content.ts",
+    "plan:today": "ts-node apps/cli/src/plan-today.ts",
+    "run:today": "ts-node apps/cli/src/run-today.ts",
+    "e2e:smoke": "ts-node apps/cli/src/e2e-smoke.ts",
+    "test:runner": "ts-node apps/cli/src/runner-tests.ts",
+    "desktop:dev": "npm run tauri:dev --prefix apps/desktop",
+    "desktop:build": "npm run tauri:build --prefix apps/desktop",
+    "lint": "echo 'TODO: add lint'",
+    "test": "npm run validate:content && npm run plan:today && npm run e2e:smoke && npm run test:runner"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.2",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

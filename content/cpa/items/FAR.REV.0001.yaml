@@ -1,0 +1,14 @@
+id: FAR.REV.0001
+type: recall
+section: FAR
+topic: FAR.REV
+format: short_answer
+prompt: "List the five steps of ASC 606 revenue recognition."
+choices: []
+answer_key: "Identify contract; identify performance obligations; determine transaction price; allocate price; recognize revenue."
+explanation: "ASC 606 uses a five-step model centered on transfer of control."
+difficulty: 2
+sources:
+  - "ASC 606 core"
+tags:
+  - core

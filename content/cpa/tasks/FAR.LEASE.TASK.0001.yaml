@@ -1,0 +1,15 @@
+id: FAR.LEASE.TASK.0001
+type: do_task
+section: FAR
+topic: FAR.LEASE
+task_kind: fix_the_mistake
+prompt: "A lease with PV of payments equal to 92% of fair value was booked as an operating lease. Identify the misclassification and outline the correct initial entry for a finance lease."
+expected_elements:
+  - "Finance lease criteria met (substantially all PV)"
+  - "Right-of-use asset and lease liability recognized"
+  - "Separation of interest vs amortization"
+rubric:
+  - id: correctness
+    scale: 1-5
+  - id: clarity
+    scale: 1-5

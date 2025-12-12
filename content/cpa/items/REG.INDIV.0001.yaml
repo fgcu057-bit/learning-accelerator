@@ -1,0 +1,16 @@
+id: REG.INDIV.0001
+type: recall
+section: REG
+topic: REG.INDIV
+format: mcq
+prompt: "Which of the following is included in gross income for an individual?"
+choices:
+  - "Municipal bond interest"
+  - "Alimony received from post-2018 divorce"
+  - "Return of capital"
+  - "Life insurance proceeds paid on death"
+answer_key: "Alimony received from post-2018 divorce"
+explanation: "Post-2018 alimony is taxable to the recipient; municipal interest and death benefits are excluded, return of capital is not income."
+difficulty: 2
+sources:
+  - "IRC"

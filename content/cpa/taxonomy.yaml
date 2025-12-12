@@ -1,0 +1,30 @@
+accreditation: CPA
+sections:
+  - id: FAR
+    name: Financial Accounting & Reporting
+    topics:
+      - id: FAR.REV
+        name: Revenue Recognition
+      - id: FAR.LEASE
+        name: Leases
+      - id: FAR.INVENTORY
+        name: Inventory Basics
+  - id: AUD
+    name: Auditing & Attestation
+    topics:
+      - id: AUD.EVID
+        name: Audit Evidence
+      - id: AUD.REPORT
+        name: Audit Reporting
+  - id: REG
+    name: Regulation
+    topics:
+      - id: REG.INDIV
+        name: Individual Taxation
+      - id: REG.BUSINESS
+        name: Business Entities
+  - id: TCP
+    name: Tax Compliance and Planning
+    topics:
+      - id: TCP.INDIV
+        name: Tax Planning Individuals

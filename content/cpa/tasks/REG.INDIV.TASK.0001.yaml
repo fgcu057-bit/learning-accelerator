@@ -1,0 +1,15 @@
+id: REG.INDIV.TASK.0001
+type: do_task
+section: REG
+topic: REG.INDIV
+task_kind: build_from_scratch
+prompt: "Draft a 3-bullet checklist to determine whether a taxpayer qualifies for the child tax credit."
+expected_elements:
+  - "Age/residency relationship test"
+  - "Support and dependent status"
+  - "Income phaseout awareness"
+rubric:
+  - id: completeness
+    scale: 1-5
+  - id: accuracy
+    scale: 1-5

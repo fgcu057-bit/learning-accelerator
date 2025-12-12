@@ -1,0 +1,8 @@
+/node_modules
+/dist
+/data/
+/logs/
+# Allow keeping folder structure
+!logs/.gitkeep
+!data/.gitkeep
+!.gitignore

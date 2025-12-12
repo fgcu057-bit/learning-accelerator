@@ -1,0 +1,18 @@
+id: AUD.EVID.0001
+type: recall
+section: AUD
+topic: AUD.EVID
+format: mcq
+prompt: "Which source provides the most reliable audit evidence?"
+choices:
+  - "Inquiry of management"
+  - "Internal documents approved by controller"
+  - "External confirmations received directly by the auditor"
+  - "Observation of client procedures"
+answer_key: "External confirmations received directly by the auditor"
+explanation: "External, auditor-controlled evidence is more reliable than internal or observed evidence."
+difficulty: 1
+sources:
+  - "AU-C 500"
+tags:
+  - reliability

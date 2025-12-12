@@ -1,0 +1,7 @@
+/home/fgcu057/learning-accelerator/apps/desktop/src-tauri/target/debug/deps/smallvec-258d56ac25e3753f.d: /home/fgcu057/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smallvec-1.15.1/src/lib.rs
+
+/home/fgcu057/learning-accelerator/apps/desktop/src-tauri/target/debug/deps/libsmallvec-258d56ac25e3753f.rlib: /home/fgcu057/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smallvec-1.15.1/src/lib.rs
+
+/home/fgcu057/learning-accelerator/apps/desktop/src-tauri/target/debug/deps/libsmallvec-258d56ac25e3753f.rmeta: /home/fgcu057/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smallvec-1.15.1/src/lib.rs
+
+/home/fgcu057/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smallvec-1.15.1/src/lib.rs:

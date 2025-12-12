@@ -1,0 +1,12 @@
+id: FAR.LEASE.0001
+type: recall
+section: FAR
+topic: FAR.LEASE
+format: short_answer
+prompt: "Name one criterion that causes a lease to be classified as a finance lease for a lessee under ASC 842."
+choices: []
+answer_key: "Ownership transfer, purchase option reasonably certain to be exercised, lease term is major part of economic life, PV of payments is substantially all of fair value, or asset is specialized with no alternative use."
+explanation: "Meeting any single criterion results in finance lease classification for the lessee."
+difficulty: 2
+sources:
+  - "ASC 842"

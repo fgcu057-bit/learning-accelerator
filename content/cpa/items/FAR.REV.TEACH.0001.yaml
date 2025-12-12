@@ -1,0 +1,8 @@
+id: FAR.REV.TEACH.0001
+type: teach_back
+section: FAR
+topic: FAR.REV
+prompt: "Explain in three bullets how variable consideration is estimated and constrained under ASC 606."
+difficulty: 2
+tags:
+  - teachback

@@ -1,0 +1,18 @@
+id: FAR.REV.0002
+type: recall
+section: FAR
+topic: FAR.REV
+format: mcq
+prompt: "When does revenue typically get recognized under ASC 606?"
+choices:
+  - "When cash is received"
+  - "When risks and rewards transfer"
+  - "When control of the promised good or service transfers"
+  - "At contract signing"
+answer_key: "When control of the promised good or service transfers"
+explanation: "Revenue is recognized upon transfer of control, which may differ from risk transfer or cash receipt."
+difficulty: 2
+sources:
+  - "ASC 606"
+tags:
+  - timing

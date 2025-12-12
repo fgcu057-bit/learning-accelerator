@@ -1,0 +1,36 @@
+{
+  "package": {
+    "productName": "Learning Accelerator",
+    "version": "0.1.0"
+  },
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devPath": "http://localhost:5173",
+    "distDir": "dist"
+  },
+  "tauri": {
+    "macOSPrivateApi": false,
+    "windows": [
+      {
+        "title": "Learning Accelerator",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "bundle": {
+      "active": false,
+      "identifier": "com.learning.accelerator",
+      "targets": "all"
+    },
+    "allowlist": {
+      "fs": {
+        "readFile": true,
+        "readDir": true
+      },
+      "path": {
+        "all": true
+      }
+    }
+  }
+}

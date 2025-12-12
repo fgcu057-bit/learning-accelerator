@@ -1,0 +1,16 @@
+id: FAR.INVENTORY.0001
+type: recall
+section: FAR
+topic: FAR.INVENTORY
+format: mcq
+prompt: "Lower of cost or net realizable value applies to which inventory measurement?"
+choices:
+  - "LIFO inventories"
+  - "FIFO inventories"
+  - "Specific identification only"
+  - "All inventory methods"
+answer_key: "FIFO inventories"
+explanation: "U.S. GAAP applies LCNRV to inventories measured using FIFO or average cost; LIFO/retail use LCM."
+difficulty: 2
+sources:
+  - "ASC 330"
